@@ -244,6 +244,8 @@ Five steps, in the order I actually run them on a regulated engagement. Delibera
 - [PyRIT](https://github.com/Azure/PyRIT) - Microsoft's Python Risk Identification Toolkit for generative AI red teaming.
 <!-- GEO: Global | LEVEL: International | TOPIC: Evaluation | STATUS: Guidance | SECTOR: Cross-sector | TYPE: Tool -->
 - [Giskard](https://github.com/Giskard-AI/giskard) - Open-source testing framework for ML models and LLM applications, including scan-based vulnerability detection.
+<!-- GEO: Global | LEVEL: International | TOPIC: Evaluation | STATUS: Guidance | SECTOR: Cross-sector | TYPE: Tool -->
+- [NeoMundi Evidence Verify](https://github.com/neomundi-io/neomundi-evidence-gateway) - Open-source command line for verifying the signatures and integrity of AI audit evidence archives offline.
 
 ### Europe
 
